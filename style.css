@@ -1,0 +1,1095 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+@font-face{
+font-family:Ipek;
+src:url("font.ttf");
+}
+
+body{
+
+background:#f8f6f2;
+
+font-family:Ipek;
+
+overflow-x:hidden;
+
+direction:rtl;
+
+}
+
+.page{
+
+position:relative;
+
+width:100%;
+
+max-width:430px;
+
+margin:auto;
+
+min-height:100vh;
+
+background:#f8f6f2;
+
+padding:35px 25px 80px;
+
+overflow:hidden;
+
+}
+
+.logo-en{
+
+display:block;
+
+width:350px;
+
+margin:200 auto;
+
+}
+
+.logo-fa{
+
+display:block;
+
+width:125px;
+
+margin:8px auto 0;
+
+}
+
+.welcome{
+
+display:block;
+
+width:240px;
+
+margin:20px auto 0;
+
+}
+
+.line{
+
+display:block;
+
+width:170px;
+
+margin:100px auto 0;
+
+}
+
+.slogan{
+
+display:block;
+
+width:300px;
+
+margin:25px auto 0;
+
+}
+
+.connect-title{
+
+display:block;
+
+width:250px;
+
+margin:42px auto 35px;
+
+}
+
+.contact-boxes{
+
+display:flex;
+
+flex-direction:column;
+
+gap:14px;
+
+width:100%;
+
+margin:0 auto;
+
+}
+
+.contact-boxes a{
+
+height:56px;
+
+border:2px solid #c86228;
+
+border-radius:16px;
+
+background:#ffffff;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 18px;
+
+text-decoration:none;
+
+color:#3f4348;
+
+font-size:20px;
+
+transition:.25s;
+
+box-shadow:0 4px 12px rgba(0,0,0,.05);
+
+}
+
+.contact-boxes a:hover{
+
+background:#c86228;
+
+color:#ffffff;
+
+transform:translateY(-2px);
+
+}
+
+.icon{
+
+width:px;
+
+height:20px;
+
+object-fit:contain;
+
+margin-left:12px;
+
+filter:grayscale(100%) brightness(.45);
+
+}
+
+.contact-boxes span{
+
+flex:1;
+
+text-align:right;
+
+font-size:30px;
+
+font-weight:500;
+
+}
+
+.location-box{
+
+margin-top:34px;
+
+border:2px solid #c86228;
+
+border-radius:18px;
+
+background:#ffffff;
+
+padding:22px;
+
+text-align:center;
+
+box-shadow:0 4px 12px rgba(0,0,0,.05);
+
+
+
+}
+
+.here-title{
+
+display:block;
+
+width:56px;
+
+margin:0 auto 18px;
+
+}
+
+.city{
+
+display:block;
+
+width:90px;
+
+margin:0 auto 20px;
+
+}.location-link{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+text-decoration:none;
+
+color:#444;
+
+font-size:17px;
+
+margin-top:6px;
+
+}
+
+.location-icon{
+
+width:24px;
+
+height:24px;
+
+object-fit:contain;
+
+filter:grayscale(100%) brightness(.45);
+
+}
+
+.footer{
+
+position:relative;
+
+margin-top:70px;
+
+min-height:250px;
+
+}
+
+.printer{
+
+position:absolute;
+
+right:-20px;
+
+bottom:0;
+
+width:220px;
+
+opacity:.80;
+
+pointer-events:none;
+
+}
+
+.footer-logo{
+
+position:absolute;
+
+left:20px;
+
+bottom:35px;
+
+width:180px;
+
+opacity:.9;
+
+}
+
+.cafe-left{
+
+pointer-events:none;
+
+}
+
+.cafe-right{
+
+pointer-events:none;
+
+}
+
+.contact-boxes a:hover .icon{
+
+filter:brightness(0) invert(1);
+
+}
+
+.location-link:hover{
+
+color:#bf9a52;
+
+}
+
+.location-link:hover .location-icon{
+
+filter:none;
+
+}@media screen and (max-width:430px){
+
+.page{
+
+padding-left:22px;
+
+padding-right:22px;
+
+}
+
+.logo-en{
+
+width:220px;
+
+}
+
+.logo-fa{
+
+width:115px;
+
+}
+
+.welcome{
+
+width:220px;
+
+}
+
+.line{
+
+width:150px;
+
+}
+
+.slogan{
+
+width:280px;
+
+}
+
+.connect-title{
+
+width:230px;
+
+margin-top:300px;
+
+}
+
+.contact-boxes a{
+
+height:54px;
+
+border-radius:14px;
+
+font-size:16px;
+
+}
+
+.contact-boxes span{
+
+font-size:16px;
+
+}
+
+.location-box{
+
+padding:18px;
+
+}
+
+.here-title{
+
+width:400px;
+
+}
+
+.printer{
+
+width:200px;
+
+right:-30px;
+
+}
+
+.footer-logo{
+
+width:160px;
+
+left:10px;
+
+}
+
+}
+
+
+@media screen and (max-width:350px){
+
+.logo-en{
+
+width:190px;
+
+}
+
+.logo-fa{
+
+width:100px;
+
+}
+
+.slogan{
+
+width:600px;
+
+}
+
+.contact-boxes a{
+
+height:50px;
+
+}
+
+.icon{
+
+width:22px;
+
+height:22px;
+
+}
+
+}/* ---------- Animations ---------- */
+
+.logo-en,
+.logo-fa,
+.welcome,
+.line,
+.slogan,
+.connect-title,
+.location-box,
+.footer-logo{
+
+animation:fadeUp .8s ease both;
+
+}
+
+.contact-boxes a{
+
+animation:fadeUp .7s ease both;
+
+}
+
+.contact-boxes a:nth-child(1){animation-delay:.05s;}
+.contact-boxes a:nth-child(2){animation-delay:.10s;}
+.contact-boxes a:nth-child(3){animation-delay:.15s;}
+.contact-boxes a:nth-child(4){animation-delay:.20s;}
+.contact-boxes a:nth-child(5){animation-delay:.25s;}
+
+.printer{
+
+animation:printerIn 1.2s ease both;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes printerIn{
+
+from{
+
+opacity:0;
+
+transform:translateX(70px);
+
+}
+
+to{
+
+opacity:.8;
+
+transform:translateX(0);
+
+}
+
+}
+
+.contact-boxes a{
+
+cursor:pointer;
+
+}
+
+.contact-boxes a:active{
+
+transform:scale(.98);
+
+}
+
+img{
+
+user-select:none;
+
+-webkit-user-drag:none;
+
+}/* ---------- Final Polish ---------- */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body::-webkit-scrollbar{
+
+width:6px;
+
+}
+
+body::-webkit-scrollbar-thumb{
+
+background:#bf9a52;
+
+border-radius:10px;
+
+}
+
+body::-webkit-scrollbar-track{
+
+background:#f8f6f2;
+
+}
+
+.logo-en:hover{
+
+transform:scale(1.03);
+
+transition:.3s;
+
+}
+
+.logo-fa:hover{
+
+transform:scale(1.03);
+
+transition:.3s;
+
+}
+
+.footer-logo{
+
+transition:.3s;
+
+}
+
+.footer-logo:hover{
+
+transform:scale(1.04);
+
+}
+
+.printer{
+
+transition:.4s;
+
+}
+
+.printer:hover{
+
+transform:translateY(-6px);
+
+opacity:1;
+
+}
+
+.contact-boxes a{
+
+font-weight:500;
+
+letter-spacing:.2px;
+
+}
+
+.location-box{
+
+transition:.3s;
+
+}
+
+.location-box:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 22px rgba(0,0,0,.08);
+
+}
+
+.page{
+
+padding-bottom:40px;
+
+}/* ===== IPEK FINAL ALIGNMENT FIX ===== */
+
+.page{
+    width:100%;
+    max-width:720px;
+    margin:0 auto;
+    position:relative;
+    overflow:hidden;
+    min-height:100vh;
+    padding-top:25px;
+}
+
+
+/* لوگوها */
+
+.logo-en{
+    display:block;
+    width:220px;
+    margin-top: -80px;
+}
+
+.logo-fa{
+    display:block;
+    width:120px;
+    margin-top: -120px;
+}
+
+.welcome{
+    display:block;
+    width:260px;
+    margin:20px auto;
+}
+
+.line{
+    display:block;
+    width:180px;
+    margin:10px auto;
+}
+
+.slogan{
+    display:block;
+    width:340px;
+    max-width:90%;
+    margin:15px auto 25px;
+}
+
+
+
+/* عنوان راه های ارتباط */
+
+.connect-title{
+    display:block;
+    width:250px;
+    margin:0 auto 20px;
+}
+
+
+
+/* کادرهای ارتباط */
+
+.contact-boxes{
+    width:75%;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+
+.contact-boxes a{
+
+    height:65px;
+    border:1px solid #c97835;
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+
+    padding:0 25px;
+    text-decoration:none;
+
+    color:#999;
+    position:relative;
+
+}
+
+
+.contact-boxes .icon{
+
+    width:35px;
+    height:35px;
+    object-fit:contain;
+
+    margin-left:25px;
+
+}
+
+
+.contact-boxes span{
+
+    flex:1;
+    text-align:center;
+    font-size:18px;
+
+}
+
+
+
+/* لوکیشن */
+
+.location-box{
+
+    width:75%;
+    margin:40px auto 0;
+
+    border:1px solid #c97835;
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+
+.here-title{
+
+    width:160px;
+    margin-bottom:10px;
+
+}
+
+
+.city{
+
+    width:56px;
+    display:block;
+    margin:200 auto 10px;
+
+}
+
+
+.location-link{
+
+    text-decoration:none;
+    color:#c97835;
+
+}
+
+
+.location-icon{
+
+    width:30px;
+    vertical-align:middle;
+
+}
+
+
+
+/* پرینتر پایین */
+
+.printer{
+
+    position:absolute;
+
+    right:-20px;
+    bottom:20px;
+
+    width:240px;
+
+    opacity:.8;
+
+}
+
+
+.footer{
+
+    height:280px;
+    position:relative;
+    margin-top:60px;
+
+}
+
+
+.footer-logo{
+
+    position:absolute;
+
+    left:50px;
+    bottom:80px;
+
+    width:260px;
+
+}
+
+
+
+/* موبایل */
+
+@media(max-width:600px){
+
+.page{
+
+    max-width:100%;
+
+}
+
+
+.contact-boxes,
+.location-box{
+
+    width:56%;
+
+}
+
+
+.logo-en{
+
+    width:1000px;
+
+}
+
+
+.slogan{
+
+    width:280px;
+
+}
+
+
+.printer{
+
+    width:180px;
+
+}
+
+}/* ===== IPEK COMPACT LAYOUT FIX ===== */
+
+.page{
+    max-width:600px !important;
+    margin:0 auto !important;
+    padding:10px 0 0 !important;
+}
+
+
+/* لوگو بالا */
+
+.logo-en{
+    width:600px !important;
+    margin:800 auto 5px !important;
+}
+
+.logo-fa{
+    width:200px !important;
+    margin: 200 8px !important;
+}
+
+.welcome{
+    width:500px !important;
+    margin:-260px auto !important;
+}
+
+.line{
+    width:300px !important;
+    margin-top: -350px;
+}
+
+.slogan{
+    width:470px !important;
+    margin:-260px auto 15px !important;
+}
+
+
+/* عنوان ارتباط */
+
+.connect-title{
+    width:400px !important;
+    margin:-230px auto 12px !important;
+}
+
+
+/* باکس های ارتباط */
+
+.contact-boxes{
+    width:80% !important;
+    gap:7px !important;
+  margin-top: -80px;
+}
+
+
+.contact-boxes a{
+    height:70px !important;
+    border-radius:15px !important;
+    padding:0 15px !important;
+}
+
+
+.contact-boxes .icon{
+    width:20px !important;
+    height:20px !important;
+   
+  
+}
+
+
+.contact-boxes span{
+    font-size:25px !important;
+}
+
+
+
+/* لوکیشن */
+
+.location-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 480px;
+    height: 100px;
+    margin: -600
+    px auto;
+    z-index: 100;
+    position: relative;
+    z-index: 100
+}
+    border-radius:15px !important;
+}
+
+
+.here-title{
+    width:500px !important;
+    margin-top: -230px;
+}
+
+
+.city{
+    width:40px !important;
+}
+
+
+.location-icon{
+    width:200px !important;
+}
+
+
+/* پرینتر و پایین */
+
+.footer{
+    height:170px !important;
+    margin-top:1px !important;
+}
+
+
+.printer{
+    width:270px !important;
+    right:-30px !important;
+    bottom:0 !important;
+}
+
+
+.footer-logo{
+    width:300px !important;
+    left:100px !important;
+    bottom:-45px !important;
+}
+
+
+
+
+
+.contact-box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.side-icon {
+    position: absolute;
+    left: 35px;
+    width: 40px;
+    height: 40px;
+}
+
+
+.contact-text {
+    width: 140px;
+    height: auto;
+
+}
+
+.location-link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    position: relative;
+}
+
+.location-icon{
+    position: absolute;
+    left: -190px;
+    width: 60px;
+    height: 60px;
+}
+
+.location-text{
+    width: 200px;
+    height: auto;
+    
+}
+.left{
+    position:absolute;
+    top:10px;
+    left:-295px;
+    width:700px;
+    height:auto;
+}
+
+.right{
+    position:absolute;
+    top:60%;
+    right:-190px;
+    transform:translateY(0%);
+    width:400px;
+    height:auto;
+}
+
+.down{
+    position:absolute;
+    bottom:-270px;
+    left:-10%;
+    transform:translateX(0%);
+    width:500px;
+    height:auto;
+}
+.here-title {
+    width: 400px !important;
+    height: auto !important;
+    margin-bottom: -160px;
+    margin-top: -140px;
+}
+.contact-boxes {
+    position: relative;
+    top: -60px;
+}
+svg,
+i,
+.icon,
+[class*="icon"],
+[class*="fa-"],
+.contact-box svg,
+.contact-box i {
+    color: #948b85 !important;
+    fill: #948b85 !important;
+}
+
